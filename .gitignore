@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+.env/
+
+# Deep Learning specific
+checkpoints/*.pth
+logs/*.log
+plots/*.png
+data/
+
+# OS specific
+.DS_Store
+Thumbs.db
