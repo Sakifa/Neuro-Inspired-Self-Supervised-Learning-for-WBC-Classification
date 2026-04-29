@@ -22,11 +22,14 @@ The model uses a **ResNet-4** backbone (4 residual blocks) designed for 224x224 
 
 ## 📊 Evaluation Summary
 
-| Scenario | Test Dataset | SSL Acc | Scratch Acc | SSL Lead | Key Win |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Domain Switch** | PBC (Unseen OOD) | **48%** | 38% | **+10%** | Lymphocyte (+0.34 F1) |
-| **Raabin (In-Domain)** | **98%** | 96% | **+2%** | Monocyte (+0.11 F1) |
-| **Multi-Focus** | **99%** | 97% | **+2%** | Basophil (+0.03 F1) |
+| Model (SSL Type) | Dataset | Type | SSL Train Accuracy | SSL Test Accuracy | Scratch Train Accuracy | Scratch Test Accuracy | Gain |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| SimCLR (Standard) | Raabin (20%) | In-domain | 99.05% | 97% | 98.01% | 95% | +2% |
+| Unified Multi-Domain SSL | Raabin (20%) | In-domain | 99.32% | 98% | 98.59% | 96% | +2% |
+| Unified Multi-Domain SSL | Multi-Focus (20%) | In-domain | 99.3% | 99% | 98.5% | 97% | +2% |
+| Unified Multi-Domain SSL | PBC (100%) | OOD (Unseen) | - | 55% | - | 55% | 0% |
+| Hybrid Hebbian + SimCLR | KRD-WBC (100%) | OOD (Unseen) | - | 53% | - | 52% | +1% |
+| SimCLR (Standard) | PBC (100%) | OOD (Unseen) | - | 48% | - | 38% | +10% |
 
 ## 📂 Project Structure
 
